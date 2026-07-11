@@ -16,7 +16,8 @@ fi
 cd kubernates-setup
 
 echo "Running Kubernetes agent setup..."
-chmod +x infra_create_k8s-agent.sh
-./infra_create_k8s-agent.sh
+chmod +x agent-k8s.sh
+sh agent-k8s.sh
+
 
 echo "Kubernetes agent setup completed."
